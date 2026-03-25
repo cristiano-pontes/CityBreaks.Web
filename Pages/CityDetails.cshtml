@@ -1,0 +1,36 @@
+﻿@page "{name}"
+@model CityBreaks.Web.Pages.CityDetailsModel
+@{
+    ViewData["Title"] = "Detalhes da Cidade";
+}
+
+@if (Model.City is null)
+{
+    <h1>Cidade não encontrada</h1>
+    <p>A cidade "@Model.SearchName" não foi localizada.</p>
+}
+else
+{
+    <h1>@Model.City.Name</h1>
+
+    <div style="border: 1px solid #ccc; padding: 20px; margin: 10px;">
+        <h3>País: @Model.City.Country?.CountryName (@Model.City.Country?.CountryCode)</h3>
+
+        @if (Model.City.Properties.Any())
+        {
+            <h4>Propriedades Turísticas:</h4>
+            <ul>
+                @foreach (var prop in Model.City.Properties)
+                {
+                    <li>
+                        <strong>@prop.Name</strong> - R$ @prop.PricePerNight.ToString("F2")/noite
+                    </li>
+                }
+            </ul>
+        }
+        else
+        {
+            <p>Nenhuma propriedade cadastrada nesta cidade.</p>
+        }
+    </div>
+}

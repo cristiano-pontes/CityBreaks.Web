@@ -1,0 +1,545 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\crist\\source\\repos\\DR4_TP3\\CityBreaks.Web\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A34A9060-6E30-47F9-B929-D7CFA4B6B39B}|CityBreaks.Web.csproj|c:\\users\\crist\\source\\repos\\dr4_tp3\\citybreaks.web\\services\\propertyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A34A9060-6E30-47F9-B929-D7CFA4B6B39B}|CityBreaks.Web.csproj|solutionrelative:services\\propertyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A34A9060-6E30-47F9-B929-D7CFA4B6B39B}|CityBreaks.Web.csproj|c:\\users\\crist\\source\\repos\\dr4_tp3\\citybreaks.web\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A34A9060-6E30-47F9-B929-D7CFA4B6B39B}|CityBreaks.Web.csproj|solutionrelative:pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A34A9060-6E30-47F9-B929-D7CFA4B6B39B}|CityBreaks.Web.csproj|c:\\users\\crist\\source\\repos\\dr4_tp3\\citybreaks.web\\pages\\filterproperties.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A34A9060-6E30-47F9-B929-D7CFA4B6B39B}|CityBreaks.Web.csproj|solutionrelative:pages\\filterproperties.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A34A9060-6E30-47F9-B929-D7CFA4B6B39B}|CityBreaks.Web.csproj|c:\\users\\crist\\source\\repos\\dr4_tp3\\citybreaks.web\\pages\\filterproperties.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A34A9060-6E30-47F9-B929-D7CFA4B6B39B}|CityBreaks.Web.csproj|solutionrelative:pages\\filterproperties.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A34A9060-6E30-47F9-B929-D7CFA4B6B39B}|CityBreaks.Web.csproj|c:\\users\\crist\\source\\repos\\dr4_tp3\\citybreaks.web\\services\\cityservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A34A9060-6E30-47F9-B929-D7CFA4B6B39B}|CityBreaks.Web.csproj|solutionrelative:services\\cityservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A34A9060-6E30-47F9-B929-D7CFA4B6B39B}|CityBreaks.Web.csproj|c:\\users\\crist\\source\\repos\\dr4_tp3\\citybreaks.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A34A9060-6E30-47F9-B929-D7CFA4B6B39B}|CityBreaks.Web.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A34A9060-6E30-47F9-B929-D7CFA4B6B39B}|CityBreaks.Web.csproj|c:\\users\\crist\\source\\repos\\dr4_tp3\\citybreaks.web\\services\\ipropertyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A34A9060-6E30-47F9-B929-D7CFA4B6B39B}|CityBreaks.Web.csproj|solutionrelative:services\\ipropertyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A34A9060-6E30-47F9-B929-D7CFA4B6B39B}|CityBreaks.Web.csproj|c:\\users\\crist\\source\\repos\\dr4_tp3\\citybreaks.web\\data\\configurations\\propertyconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A34A9060-6E30-47F9-B929-D7CFA4B6B39B}|CityBreaks.Web.csproj|solutionrelative:data\\configurations\\propertyconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A34A9060-6E30-47F9-B929-D7CFA4B6B39B}|CityBreaks.Web.csproj|c:\\users\\crist\\source\\repos\\dr4_tp3\\citybreaks.web\\models\\property.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A34A9060-6E30-47F9-B929-D7CFA4B6B39B}|CityBreaks.Web.csproj|solutionrelative:models\\property.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A34A9060-6E30-47F9-B929-D7CFA4B6B39B}|CityBreaks.Web.csproj|c:\\users\\crist\\source\\repos\\dr4_tp3\\citybreaks.web\\pages\\deleteproperty.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A34A9060-6E30-47F9-B929-D7CFA4B6B39B}|CityBreaks.Web.csproj|solutionrelative:pages\\deleteproperty.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A34A9060-6E30-47F9-B929-D7CFA4B6B39B}|CityBreaks.Web.csproj|c:\\users\\crist\\source\\repos\\dr4_tp3\\citybreaks.web\\pages\\editproperty.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A34A9060-6E30-47F9-B929-D7CFA4B6B39B}|CityBreaks.Web.csproj|solutionrelative:pages\\editproperty.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A34A9060-6E30-47F9-B929-D7CFA4B6B39B}|CityBreaks.Web.csproj|c:\\users\\crist\\source\\repos\\dr4_tp3\\citybreaks.web\\services\\icityservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A34A9060-6E30-47F9-B929-D7CFA4B6B39B}|CityBreaks.Web.csproj|solutionrelative:services\\icityservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A34A9060-6E30-47F9-B929-D7CFA4B6B39B}|CityBreaks.Web.csproj|c:\\users\\crist\\source\\repos\\dr4_tp3\\citybreaks.web\\migrations\\20260325000506_adddeletedattoproperty.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A34A9060-6E30-47F9-B929-D7CFA4B6B39B}|CityBreaks.Web.csproj|solutionrelative:migrations\\20260325000506_adddeletedattoproperty.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A34A9060-6E30-47F9-B929-D7CFA4B6B39B}|CityBreaks.Web.csproj|c:\\users\\crist\\source\\repos\\dr4_tp3\\citybreaks.web\\pages\\deleteproperty.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A34A9060-6E30-47F9-B929-D7CFA4B6B39B}|CityBreaks.Web.csproj|solutionrelative:pages\\deleteproperty.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A34A9060-6E30-47F9-B929-D7CFA4B6B39B}|CityBreaks.Web.csproj|c:\\users\\crist\\source\\repos\\dr4_tp3\\citybreaks.web\\pages\\editproperty.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A34A9060-6E30-47F9-B929-D7CFA4B6B39B}|CityBreaks.Web.csproj|solutionrelative:pages\\editproperty.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A34A9060-6E30-47F9-B929-D7CFA4B6B39B}|CityBreaks.Web.csproj|c:\\users\\crist\\source\\repos\\dr4_tp3\\citybreaks.web\\pages\\createproperty.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A34A9060-6E30-47F9-B929-D7CFA4B6B39B}|CityBreaks.Web.csproj|solutionrelative:pages\\createproperty.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A34A9060-6E30-47F9-B929-D7CFA4B6B39B}|CityBreaks.Web.csproj|c:\\users\\crist\\source\\repos\\dr4_tp3\\citybreaks.web\\pages\\createproperty.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A34A9060-6E30-47F9-B929-D7CFA4B6B39B}|CityBreaks.Web.csproj|solutionrelative:pages\\createproperty.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A34A9060-6E30-47F9-B929-D7CFA4B6B39B}|CityBreaks.Web.csproj|c:\\users\\crist\\source\\repos\\dr4_tp3\\citybreaks.web\\pages\\citydetails.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A34A9060-6E30-47F9-B929-D7CFA4B6B39B}|CityBreaks.Web.csproj|solutionrelative:pages\\citydetails.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A34A9060-6E30-47F9-B929-D7CFA4B6B39B}|CityBreaks.Web.csproj|c:\\users\\crist\\source\\repos\\dr4_tp3\\citybreaks.web\\pages\\citydetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A34A9060-6E30-47F9-B929-D7CFA4B6B39B}|CityBreaks.Web.csproj|solutionrelative:pages\\citydetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A34A9060-6E30-47F9-B929-D7CFA4B6B39B}|CityBreaks.Web.csproj|c:\\users\\crist\\source\\repos\\dr4_tp3\\citybreaks.web\\pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A34A9060-6E30-47F9-B929-D7CFA4B6B39B}|CityBreaks.Web.csproj|solutionrelative:pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A34A9060-6E30-47F9-B929-D7CFA4B6B39B}|CityBreaks.Web.csproj|c:\\users\\crist\\source\\repos\\dr4_tp3\\citybreaks.web\\data\\configurations\\cityconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A34A9060-6E30-47F9-B929-D7CFA4B6B39B}|CityBreaks.Web.csproj|solutionrelative:data\\configurations\\cityconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A34A9060-6E30-47F9-B929-D7CFA4B6B39B}|CityBreaks.Web.csproj|c:\\users\\crist\\source\\repos\\dr4_tp3\\citybreaks.web\\data\\configurations\\countryconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A34A9060-6E30-47F9-B929-D7CFA4B6B39B}|CityBreaks.Web.csproj|solutionrelative:data\\configurations\\countryconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A34A9060-6E30-47F9-B929-D7CFA4B6B39B}|CityBreaks.Web.csproj|c:\\users\\crist\\source\\repos\\dr4_tp3\\citybreaks.web\\migrations\\20260324002258_fluentapiconfigurations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A34A9060-6E30-47F9-B929-D7CFA4B6B39B}|CityBreaks.Web.csproj|solutionrelative:migrations\\20260324002258_fluentapiconfigurations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A34A9060-6E30-47F9-B929-D7CFA4B6B39B}|CityBreaks.Web.csproj|c:\\users\\crist\\source\\repos\\dr4_tp3\\citybreaks.web\\data\\citybreakscontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A34A9060-6E30-47F9-B929-D7CFA4B6B39B}|CityBreaks.Web.csproj|solutionrelative:data\\citybreakscontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A34A9060-6E30-47F9-B929-D7CFA4B6B39B}|CityBreaks.Web.csproj|c:\\users\\crist\\source\\repos\\dr4_tp3\\citybreaks.web\\migrations\\20260323235253_addpropertyentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A34A9060-6E30-47F9-B929-D7CFA4B6B39B}|CityBreaks.Web.csproj|solutionrelative:migrations\\20260323235253_addpropertyentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A34A9060-6E30-47F9-B929-D7CFA4B6B39B}|CityBreaks.Web.csproj|c:\\users\\crist\\source\\repos\\dr4_tp3\\citybreaks.web\\models\\city.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A34A9060-6E30-47F9-B929-D7CFA4B6B39B}|CityBreaks.Web.csproj|solutionrelative:models\\city.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A34A9060-6E30-47F9-B929-D7CFA4B6B39B}|CityBreaks.Web.csproj|c:\\users\\crist\\source\\repos\\dr4_tp3\\citybreaks.web\\migrations\\20260323233908_addcityentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A34A9060-6E30-47F9-B929-D7CFA4B6B39B}|CityBreaks.Web.csproj|solutionrelative:migrations\\20260323233908_addcityentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A34A9060-6E30-47F9-B929-D7CFA4B6B39B}|CityBreaks.Web.csproj|c:\\users\\crist\\source\\repos\\dr4_tp3\\citybreaks.web\\models\\country.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A34A9060-6E30-47F9-B929-D7CFA4B6B39B}|CityBreaks.Web.csproj|solutionrelative:models\\country.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A34A9060-6E30-47F9-B929-D7CFA4B6B39B}|CityBreaks.Web.csproj|c:\\users\\crist\\source\\repos\\dr4_tp3\\citybreaks.web\\migrations\\20260323224406_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A34A9060-6E30-47F9-B929-D7CFA4B6B39B}|CityBreaks.Web.csproj|solutionrelative:migrations\\20260323224406_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A34A9060-6E30-47F9-B929-D7CFA4B6B39B}|CityBreaks.Web.csproj|c:\\users\\crist\\source\\repos\\dr4_tp3\\citybreaks.web\\citybreaks.db||{25834150-CD7E-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{A34A9060-6E30-47F9-B929-D7CFA4B6B39B}|CityBreaks.Web.csproj|solutionrelative:citybreaks.db||{25834150-CD7E-11D0-92DF-00A0C9138C45}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A34A9060-6E30-47F9-B929-D7CFA4B6B39B}|CityBreaks.Web.csproj|c:\\users\\crist\\source\\repos\\dr4_tp3\\citybreaks.web\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A34A9060-6E30-47F9-B929-D7CFA4B6B39B}|CityBreaks.Web.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A34A9060-6E30-47F9-B929-D7CFA4B6B39B}|CityBreaks.Web.csproj|c:\\users\\crist\\source\\repos\\dr4_tp3\\citybreaks.web\\migrations\\20260324003332_seedinitialdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A34A9060-6E30-47F9-B929-D7CFA4B6B39B}|CityBreaks.Web.csproj|solutionrelative:migrations\\20260324003332_seedinitialdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FilterProperties.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\DR4_TP3\\CityBreaks.Web\\Pages\\FilterProperties.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\FilterProperties.cshtml.cs",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\DR4_TP3\\CityBreaks.Web\\Pages\\FilterProperties.cshtml.cs",
+              "RelativeToolTip": "Pages\\FilterProperties.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T01:11:57.915Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FilterProperties.cshtml",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\DR4_TP3\\CityBreaks.Web\\Pages\\FilterProperties.cshtml",
+              "RelativeDocumentMoniker": "Pages\\FilterProperties.cshtml",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\DR4_TP3\\CityBreaks.Web\\Pages\\FilterProperties.cshtml",
+              "RelativeToolTip": "Pages\\FilterProperties.cshtml",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-25T01:11:30.097Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PropertyService.cs",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\DR4_TP3\\CityBreaks.Web\\Services\\PropertyService.cs",
+              "RelativeDocumentMoniker": "Services\\PropertyService.cs",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\DR4_TP3\\CityBreaks.Web\\Services\\PropertyService.cs",
+              "RelativeToolTip": "Services\\PropertyService.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAkwA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T01:06:26.74Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IPropertyService.cs",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\DR4_TP3\\CityBreaks.Web\\Services\\IPropertyService.cs",
+              "RelativeDocumentMoniker": "Services\\IPropertyService.cs",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\DR4_TP3\\CityBreaks.Web\\Services\\IPropertyService.cs",
+              "RelativeToolTip": "Services\\IPropertyService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T01:04:06.671Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\DR4_TP3\\CityBreaks.Web\\Pages\\Index.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Index.cshtml",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\DR4_TP3\\CityBreaks.Web\\Pages\\Index.cshtml",
+              "RelativeToolTip": "Pages\\Index.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABQAAABfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-23T22:57:17.392Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DeleteProperty.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\DR4_TP3\\CityBreaks.Web\\Pages\\DeleteProperty.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\DeleteProperty.cshtml.cs",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\DR4_TP3\\CityBreaks.Web\\Pages\\DeleteProperty.cshtml.cs",
+              "RelativeToolTip": "Pages\\DeleteProperty.cshtml.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T00:14:36.675Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Property.cs",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\DR4_TP3\\CityBreaks.Web\\Models\\Property.cs",
+              "RelativeDocumentMoniker": "Models\\Property.cs",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\DR4_TP3\\CityBreaks.Web\\Models\\Property.cs",
+              "RelativeToolTip": "Models\\Property.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T23:46:59.439Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\DR4_TP3\\CityBreaks.Web\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\DR4_TP3\\CityBreaks.Web\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAA+wBIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T22:02:42.326Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CityService.cs",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\DR4_TP3\\CityBreaks.Web\\Services\\CityService.cs",
+              "RelativeDocumentMoniker": "Services\\CityService.cs",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\DR4_TP3\\CityBreaks.Web\\Services\\CityService.cs",
+              "RelativeToolTip": "Services\\CityService.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAYwCQAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T00:40:42.251Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "EditProperty.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\DR4_TP3\\CityBreaks.Web\\Pages\\EditProperty.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\EditProperty.cshtml.cs",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\DR4_TP3\\CityBreaks.Web\\Pages\\EditProperty.cshtml.cs",
+              "RelativeToolTip": "Pages\\EditProperty.cshtml.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAkwCYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T17:56:09.187Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "PropertyConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\DR4_TP3\\CityBreaks.Web\\Data\\Configurations\\PropertyConfiguration.cs",
+              "RelativeDocumentMoniker": "Data\\Configurations\\PropertyConfiguration.cs",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\DR4_TP3\\CityBreaks.Web\\Data\\Configurations\\PropertyConfiguration.cs",
+              "RelativeToolTip": "Data\\Configurations\\PropertyConfiguration.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwCwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T00:12:18.908Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ICityService.cs",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\DR4_TP3\\CityBreaks.Web\\Services\\ICityService.cs",
+              "RelativeDocumentMoniker": "Services\\ICityService.cs",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\DR4_TP3\\CityBreaks.Web\\Services\\ICityService.cs",
+              "RelativeToolTip": "Services\\ICityService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T00:39:32.67Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "20260325000506_AddDeletedAtToProperty.cs",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\DR4_TP3\\CityBreaks.Web\\Migrations\\20260325000506_AddDeletedAtToProperty.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260325000506_AddDeletedAtToProperty.cs",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\DR4_TP3\\CityBreaks.Web\\Migrations\\20260325000506_AddDeletedAtToProperty.cs",
+              "RelativeToolTip": "Migrations\\20260325000506_AddDeletedAtToProperty.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T00:05:06.461Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "DeleteProperty.cshtml",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\DR4_TP3\\CityBreaks.Web\\Pages\\DeleteProperty.cshtml",
+              "RelativeDocumentMoniker": "Pages\\DeleteProperty.cshtml",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\DR4_TP3\\CityBreaks.Web\\Pages\\DeleteProperty.cshtml",
+              "RelativeToolTip": "Pages\\DeleteProperty.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-25T00:14:22.078Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "EditProperty.cshtml",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\DR4_TP3\\CityBreaks.Web\\Pages\\EditProperty.cshtml",
+              "RelativeDocumentMoniker": "Pages\\EditProperty.cshtml",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\DR4_TP3\\CityBreaks.Web\\Pages\\EditProperty.cshtml",
+              "RelativeToolTip": "Pages\\EditProperty.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-24T17:55:35.745Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "CreateProperty.cshtml",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\DR4_TP3\\CityBreaks.Web\\Pages\\CreateProperty.cshtml",
+              "RelativeDocumentMoniker": "Pages\\CreateProperty.cshtml",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\DR4_TP3\\CityBreaks.Web\\Pages\\CreateProperty.cshtml",
+              "RelativeToolTip": "Pages\\CreateProperty.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-24T17:34:33.411Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CreateProperty.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\DR4_TP3\\CityBreaks.Web\\Pages\\CreateProperty.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\CreateProperty.cshtml.cs",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\DR4_TP3\\CityBreaks.Web\\Pages\\CreateProperty.cshtml.cs",
+              "RelativeToolTip": "Pages\\CreateProperty.cshtml.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAywDUAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T17:35:08.906Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "CityDetails.cshtml",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\DR4_TP3\\CityBreaks.Web\\Pages\\CityDetails.cshtml",
+              "RelativeDocumentMoniker": "Pages\\CityDetails.cshtml",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\DR4_TP3\\CityBreaks.Web\\Pages\\CityDetails.cshtml",
+              "RelativeToolTip": "Pages\\CityDetails.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-24T17:16:50.953Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "CityDetails.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\DR4_TP3\\CityBreaks.Web\\Pages\\CityDetails.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\CityDetails.cshtml.cs",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\DR4_TP3\\CityBreaks.Web\\Pages\\CityDetails.cshtml.cs",
+              "RelativeToolTip": "Pages\\CityDetails.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T17:18:39.071Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "20260324003332_SeedInitialData.cs",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\DR4_TP3\\CityBreaks.Web\\Migrations\\20260324003332_SeedInitialData.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260324003332_SeedInitialData.cs",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\DR4_TP3\\CityBreaks.Web\\Migrations\\20260324003332_SeedInitialData.cs",
+              "RelativeToolTip": "Migrations\\20260324003332_SeedInitialData.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T00:33:33.165Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\DR4_TP3\\CityBreaks.Web\\Pages\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Index.cshtml.cs",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\DR4_TP3\\CityBreaks.Web\\Pages\\Index.cshtml.cs",
+              "RelativeToolTip": "Pages\\Index.cshtml.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABEAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T22:59:30.554Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "20260324002258_FluentApiConfigurations.cs",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\DR4_TP3\\CityBreaks.Web\\Migrations\\20260324002258_FluentApiConfigurations.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260324002258_FluentApiConfigurations.cs",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\DR4_TP3\\CityBreaks.Web\\Migrations\\20260324002258_FluentApiConfigurations.cs",
+              "RelativeToolTip": "Migrations\\20260324002258_FluentApiConfigurations.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEwAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T00:22:59.166Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "CityConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\DR4_TP3\\CityBreaks.Web\\Data\\Configurations\\CityConfiguration.cs",
+              "RelativeDocumentMoniker": "Data\\Configurations\\CityConfiguration.cs",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\DR4_TP3\\CityBreaks.Web\\Data\\Configurations\\CityConfiguration.cs",
+              "RelativeToolTip": "Data\\Configurations\\CityConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T00:10:32.877Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "CountryConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\DR4_TP3\\CityBreaks.Web\\Data\\Configurations\\CountryConfiguration.cs",
+              "RelativeDocumentMoniker": "Data\\Configurations\\CountryConfiguration.cs",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\DR4_TP3\\CityBreaks.Web\\Data\\Configurations\\CountryConfiguration.cs",
+              "RelativeToolTip": "Data\\Configurations\\CountryConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T00:09:01.687Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "CityBreaksContext.cs",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\DR4_TP3\\CityBreaks.Web\\Data\\CityBreaksContext.cs",
+              "RelativeDocumentMoniker": "Data\\CityBreaksContext.cs",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\DR4_TP3\\CityBreaks.Web\\Data\\CityBreaksContext.cs",
+              "RelativeToolTip": "Data\\CityBreaksContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T16:35:27.763Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "20260323235253_AddPropertyEntity.cs",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\DR4_TP3\\CityBreaks.Web\\Migrations\\20260323235253_AddPropertyEntity.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260323235253_AddPropertyEntity.cs",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\DR4_TP3\\CityBreaks.Web\\Migrations\\20260323235253_AddPropertyEntity.cs",
+              "RelativeToolTip": "Migrations\\20260323235253_AddPropertyEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T23:52:53.395Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "20260323233908_AddCityEntity.cs",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\DR4_TP3\\CityBreaks.Web\\Migrations\\20260323233908_AddCityEntity.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260323233908_AddCityEntity.cs",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\DR4_TP3\\CityBreaks.Web\\Migrations\\20260323233908_AddCityEntity.cs",
+              "RelativeToolTip": "Migrations\\20260323233908_AddCityEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T23:39:08.586Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "City.cs",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\DR4_TP3\\CityBreaks.Web\\Models\\City.cs",
+              "RelativeDocumentMoniker": "Models\\City.cs",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\DR4_TP3\\CityBreaks.Web\\Models\\City.cs",
+              "RelativeToolTip": "Models\\City.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T23:29:21.434Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Country.cs",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\DR4_TP3\\CityBreaks.Web\\Models\\Country.cs",
+              "RelativeDocumentMoniker": "Models\\Country.cs",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\DR4_TP3\\CityBreaks.Web\\Models\\Country.cs",
+              "RelativeToolTip": "Models\\Country.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T22:00:13.981Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "20260323224406_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\DR4_TP3\\CityBreaks.Web\\Migrations\\20260323224406_InitialCreate.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260323224406_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\DR4_TP3\\CityBreaks.Web\\Migrations\\20260323224406_InitialCreate.cs",
+              "RelativeToolTip": "Migrations\\20260323224406_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T22:44:06.265Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\DR4_TP3\\CityBreaks.Web\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\DR4_TP3\\CityBreaks.Web\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-23T22:01:40.603Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "CityBreaks.db",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\DR4_TP3\\CityBreaks.Web\\CityBreaks.db",
+              "RelativeDocumentMoniker": "CityBreaks.db",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\DR4_TP3\\CityBreaks.Web\\CityBreaks.db",
+              "RelativeToolTip": "CityBreaks.db",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAJESURBVEhLtZVPSJNhHMc/e7e5lgSLDvmng\u002BmSpRUmCWmEipeMQurQMRSPQhRzWQMbYWgy\u002BnOI6BB48FxdQggKjwbSf8KihSuTOoXbym2\u002Bz/s\u002BHdLYnvaYS/zc3u/z/fF53n88sJFIKR251xcHQrMgq3IzPY64sDkRjUZfqiu5KIJ\u002BeXloODfSEhkM4/V6F1I/M\u002B2rSQw1KIbunl7fltJNk6FQqEFdW2FdgrLyin9K1iVgDRKXGqiYwmLy6Qtsy6bjUCNu1\u002B8Rn89HZDCcW/W5DCaBrbmhVrCYyRKf\u002B4otJZl0Btu2ic1\u002B4ftCgob6Ws4Fz6sjRAbDPjXTPqJXMzFin\u002BaJxecwhUAIwZt3H/g8/41nr2fUuhatoM5fheEAISw62w7S2d6MWBbtDfjVuhatQEpJOp3BEgIpJVJKhBA4DbClrda1aAVv339c3rHJ/Ykn3Hv4GEsIFtNppqa1/9VfaAUN9bVUbN/GnkANQpgIyySwq5q62hpaW5rUuhatoHSzl9bmA\u002Bz2V\u002BM0DFyGQeO\u002BOlqa9nN7bJyRG7fUkYJoP9MVSkrcnD7VBcCDiUdMTT8nlUohzCX6ggN0tB3m5PFj6tgftHdQCI/HQzKZ5Eo4xMilMIlEAmmt/sKLElhLJuZSFiltpLQxs1mEEGotj6IEtrRwO52c6b9A39l\u002BSlxOfqSSai2PogRdR49w52aUyvIydlSWMT52l96ebrWWR1GCFaLDQ1wfvarGBfkvQTFsuEA5k4Oz4FjjoV8IGR8ZvbZTTTeUX7HY4yPt\u002Bo73AAAAAElFTkSuQmCC",
+              "WhenOpened": "2026-03-23T22:52:02.555Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

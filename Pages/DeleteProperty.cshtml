@@ -1,0 +1,11 @@
+﻿@page "{id:int}"
+@model CityBreaks.Web.Pages.DeletePropertyModel
+@{
+    ViewData["Title"] = "Excluir Propriedade";
+}
+<h1>Confirmar Exclusão</h1>
+<p>Deseja excluir logicamente a propriedade ID @Model.Id? (Dados preservados para auditoria)</p>
+<form method="post">
+    <button type="submit" class="btn btn-danger">Sim, Excluir</button>
+    <a asp-page="/Index" class="btn btn-secondary">Cancelar</a>
+</form>
